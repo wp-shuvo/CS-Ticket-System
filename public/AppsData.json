@@ -1,0 +1,434 @@
+[
+  {
+    "image": "https://i.ibb.co.com/ccF90Brz/Task-Master-Pro.png",
+    "title": "TaskMaster Pro",
+    "companyName": "NextGen Solutions",
+    "id": 1,
+    "description": "Organize your work and boost productivity with TaskMaster Pro.",
+    "size": 42.5,
+    "reviews": 1280,
+    "ratingAvg": 4.6,
+    "downloads": 250000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 220 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 520 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/ccF90Brz/Task-Master-Pro.pnghttps://i.ibb.co.com/nNk7rdXZ/Photopea-logo-svg.png",
+    "title": "PhotoEase",
+    "companyName": "PixelForge",
+    "id": 2,
+    "description": "An AI-powered photo editor with one-tap filters and retouching tools.",
+    "size": 65.2,
+    "reviews": 3200,
+    "ratingAvg": 4.7,
+    "downloads": 750000,
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 140 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 850 },
+      { "name": "5 star", "count": 1790 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/nqW2P566/images.png",
+    "title": "FitTrack",
+    "companyName": "HealthSync Labs",
+    "id": 3,
+    "description": "Track your fitness goals, workouts, and nutrition effortlessly.",
+    "size": 58.4,
+    "reviews": 2230,
+    "ratingAvg": 4.5,
+    "downloads": 540000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 180 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 950 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/9mngHDTn/images-1.png",
+    "title": "FinanceFlow",
+    "companyName": "Budgetify Inc.",
+    "id": 4,
+    "description": "Manage your income, expenses, and investments all in one place.",
+    "size": 37.9,
+    "reviews": 1890,
+    "ratingAvg": 4.3,
+    "downloads": 310000,
+    "ratings": [
+      { "name": "1 star", "count": 110 },
+      { "name": "2 star", "count": 140 },
+      { "name": "3 star", "count": 280 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 760 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/nMptgFcz/learn.webp",
+    "title": "Learnify",
+    "companyName": "EduTech Global",
+    "id": 5,
+    "description": "Interactive courses and quizzes to learn anything at your own pace.",
+    "size": 92.1,
+    "reviews": 8700,
+    "ratingAvg": 4.8,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 250 },
+      { "name": "3 star", "count": 600 },
+      { "name": "4 star", "count": 1500 },
+      { "name": "5 star", "count": 6150 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/0RVKh8pN/noteninjs.webp",
+    "title": "NoteNinja",
+    "companyName": "SmartCloud Apps",
+    "id": 6,
+    "description": "Fast, minimalist note-taking app that syncs across all devices.",
+    "size": 24.7,
+    "reviews": 1650,
+    "ratingAvg": 4.4,
+    "downloads": 400000,
+    "ratings": [
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 230 },
+      { "name": "4 star", "count": 540 },
+      { "name": "5 star", "count": 700 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/dwFXQ8Yz/tripmate.webp",
+    "title": "TripMate",
+    "companyName": "GlobeTrek Inc.",
+    "id": 7,
+    "description": "Plan trips, find attractions, and manage travel itineraries.",
+    "size": 55.3,
+    "reviews": 2920,
+    "ratingAvg": 4.6,
+    "downloads": 680000,
+    "ratings": [
+      { "name": "1 star", "count": 130 },
+      { "name": "2 star", "count": 180 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 1610 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/CpyQ1mcn/Music-Beats.webp",
+    "title": "MusicBeats",
+    "companyName": "SoundWave Co.",
+    "id": 8,
+    "description": "Stream and download millions of songs with personalized playlists.",
+    "size": 110.2,
+    "reviews": 9500,
+    "ratingAvg": 4.9,
+    "downloads": 2500000,
+    "ratings": [
+      { "name": "1 star", "count": 180 },
+      { "name": "2 star", "count": 210 },
+      { "name": "3 star", "count": 500 },
+      { "name": "4 star", "count": 1800 },
+      { "name": "5 star", "count": 6810 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/gL01kJmG/Weatherly.webp",
+    "title": "Weatherly",
+    "companyName": "SkyCast Labs",
+    "id": 9,
+    "description": "Accurate real-time weather updates and radar forecasts.",
+    "size": 33.8,
+    "reviews": 3100,
+    "ratingAvg": 4.2,
+    "downloads": 850000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 250 },
+      { "name": "3 star", "count": 500 },
+      { "name": "4 star", "count": 950 },
+      { "name": "5 star", "count": 1200 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/SH8dV5V/MindZen.webp",
+    "title": "MindZen",
+    "companyName": "CalmTech",
+    "id": 10,
+    "description": "Meditation and sleep aid app with guided sessions.",
+    "size": 47.5,
+    "reviews": 4600,
+    "ratingAvg": 4.7,
+    "downloads": 900000,
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 2950 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/qwq1ssW/Chefify.webp",
+    "title": "Chefify",
+    "companyName": "KitchenLab",
+    "id": 11,
+    "description": "Discover recipes and create shopping lists from your favorite dishes.",
+    "size": 54.1,
+    "reviews": 1850,
+    "ratingAvg": 4.5,
+    "downloads": 420000,
+    "ratings": [
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 110 },
+      { "name": "3 star", "count": 250 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 800 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/fVfD8HLQ/Code-Craft.webp",
+    "title": "CodeCraft",
+    "companyName": "DevSpace",
+    "id": 12,
+    "description": "Code, compile, and debug right from your mobile device.",
+    "size": 78.3,
+    "reviews": 4200,
+    "ratingAvg": 4.6,
+    "downloads": 990000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 240 },
+      { "name": "3 star", "count": 500 },
+      { "name": "4 star", "count": 1000 },
+      { "name": "5 star", "count": 2260 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/YT4RTN6Y/DocuScan.webp",
+    "title": "DocuScan",
+    "companyName": "SmartOffice Tools",
+    "id": 13,
+    "description": "Scan, edit, and export documents quickly and securely.",
+    "size": 40.0,
+    "reviews": 1980,
+    "ratingAvg": 4.4,
+    "downloads": 520000,
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 160 },
+      { "name": "3 star", "count": 280 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 820 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/7JdbqGdM/News-Pulse.webp",
+    "title": "NewsPulse",
+    "companyName": "InfoTech Media",
+    "id": 14,
+    "description": "Stay informed with real-time global and local news updates.",
+    "size": 32.2,
+    "reviews": 2550,
+    "ratingAvg": 4.1,
+    "downloads": 710000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 250 },
+      { "name": "3 star", "count": 500 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 700 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/p6RfQq3Y/LangGo.webp",
+    "title": "LangGo",
+    "companyName": "PolyLingua",
+    "id": 15,
+    "description": "Learn new languages easily with interactive lessons and quizzes.",
+    "size": 60.1,
+    "reviews": 3100,
+    "ratingAvg": 4.8,
+    "downloads": 870000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 260 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 1820 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/r2BXxmrh/Drive-Guard.png",
+    "title": "DriveGuard",
+    "companyName": "SafeRoad Systems",
+    "id": 16,
+    "description": "Real-time traffic updates, navigation, and driving assistance.",
+    "size": 105.4,
+    "reviews": 3400,
+    "ratingAvg": 4.3,
+    "downloads": 940000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 280 },
+      { "name": "3 star", "count": 500 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 1520 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/3YkhkYRx/ChatWave.webp",
+    "title": "ChatWave",
+    "companyName": "Connectify",
+    "id": 17,
+    "description": "Fast and secure messaging app with file sharing and calls.",
+    "size": 98.9,
+    "reviews": 8100,
+    "ratingAvg": 4.7,
+    "downloads": 2300000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 400 },
+      { "name": "3 star", "count": 700 },
+      { "name": "4 star", "count": 1500 },
+      { "name": "5 star", "count": 5200 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/h1yqDJtx/ShopEase.webp",
+    "title": "ShopEase",
+    "companyName": "RetailHub",
+    "id": 18,
+    "description": "Discover deals and shop from thousands of brands.",
+    "size": 85.7,
+    "reviews": 9200,
+    "ratingAvg": 4.6,
+    "downloads": 3100000,
+    "ratings": [
+      { "name": "1 star", "count": 350 },
+      { "name": "2 star", "count": 420 },
+      { "name": "3 star", "count": 800 },
+      { "name": "4 star", "count": 1800 },
+      { "name": "5 star", "count": 5830 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/hxHjSzTW/Calcu-Smart.png",
+    "title": "CalcuSmart",
+    "companyName": "MathTech",
+    "id": 19,
+    "description": "Smart calculator app with scientific and graphing features.",
+    "size": 25.6,
+    "reviews": 1400,
+    "ratingAvg": 4.4,
+    "downloads": 450000,
+    "ratings": [
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 240 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 480 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/RkLvPqxn/Crypto-Vault.png",
+    "title": "CryptoVault",
+    "companyName": "ChainSecure",
+    "id": 20,
+    "description": "Track, trade, and store your cryptocurrency safely.",
+    "size": 72.4,
+    "reviews": 3800,
+    "ratingAvg": 4.5,
+    "downloads": 860000,
+    "ratings": [
+      { "name": "1 star", "count": 180 },
+      { "name": "2 star", "count": 220 },
+      { "name": "3 star", "count": 450 },
+      { "name": "4 star", "count": 1000 },
+      { "name": "5 star", "count": 1950 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/QFgS54YC/Event-Link.webp",
+    "title": "EventLink",
+    "companyName": "PartyHub",
+    "id": 21,
+    "description": "Discover local events, concerts, and meetups near you.",
+    "size": 51.9,
+    "reviews": 1600,
+    "ratingAvg": 4.2,
+    "downloads": 410000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 260 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 520 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/0RR51t9T/File-Vault.webp",
+    "title": "FileVault",
+    "companyName": "DataSafe",
+    "id": 22,
+    "description": "Secure file storage with encryption and cloud sync.",
+    "size": 63.2,
+    "reviews": 2300,
+    "ratingAvg": 4.5,
+    "downloads": 770000,
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 150 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 930 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/N6BqL0pN/Home-Smart.webp",
+    "title": "HomeSmart",
+    "companyName": "IoTech",
+    "id": 23,
+    "description": "Control all your smart home devices from one app.",
+    "size": 75.6,
+    "reviews": 2800,
+    "ratingAvg": 4.3,
+    "downloads": 880000,
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 350 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 1200 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/N2XYhN7F/LitLabs.webp",
+    "title": "ReadMore",
+    "companyName": "LitLabs",
+    "id": 24,
+    "description": "Discover books, track your reading, and join book clubs.",
+    "size": 66.4,
+    "reviews": 3100,
+    "ratingAvg": 4.8,
+    "downloads": 950000,
+    "ratings": [
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 110 },
+      { "name": "3 star", "count": 250 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 1850 }
+    ]
+  }
+]

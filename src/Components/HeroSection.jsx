@@ -6,7 +6,7 @@ import hero from '../assets/hero.png';
 
 const HeroSection = () => {
   return (
-    <div className="bg-[#f5f5f5] text-center py-10 md:py-14 lg:py-18">
+    <div className="text-center py-10 md:py-14 lg:py-18">
       <h1 className="text-7xl font-bold max-sm:text-5xl max-md:text-6xl">
         We Build <br />{' '}
         <span className="text-transparent bg-clip-text bg-gradient-to-tr from-[#632ee3] to-[#9f62f2]">

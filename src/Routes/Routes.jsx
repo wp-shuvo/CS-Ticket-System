@@ -27,10 +27,6 @@ const router = createBrowserRouter([
         element: <Apps />,
       },
       {
-        path: '/appdetails',
-        element: <AppDetails />,
-      },
-      {
         path: '/installation',
         element: <Installation />,
       },
@@ -41,6 +37,10 @@ const router = createBrowserRouter([
       {
         path: '/aboutus',
         element: <AboutUs />,
+      },
+      {
+        path: '/app/:id',
+        element: <AppDetails />,
       },
     ],
   },

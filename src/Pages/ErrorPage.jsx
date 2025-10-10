@@ -1,11 +1,10 @@
 import React from 'react';
+import { useRouteError } from 'react-router';
 
 const ErrorPage = () => {
-  return (
-    <div>
-      <h1 className="text-2xl text-center">404 Page NOT found</h1>
-    </div>
-  );
+  const error = useRouteError();
+
+  return <div>{error.message}</div>;
 };
 
 export default ErrorPage;

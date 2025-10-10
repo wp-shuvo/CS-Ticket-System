@@ -6,6 +6,8 @@ import Apps from '../Pages/Apps';
 import AppDetails from '../Pages/AppDetails';
 import ErrorPage from '../Pages/ErrorPage';
 import Installation from '../Pages/Installation';
+import ContactUs from '../Pages/ContactUs';
+import AboutUs from '../Pages/AboutUs';
 
 const router = createBrowserRouter([
   {
@@ -31,6 +33,14 @@ const router = createBrowserRouter([
       {
         path: '/installation',
         element: <Installation />,
+      },
+      {
+        path: '/contactus',
+        element: <ContactUs />,
+      },
+      {
+        path: '/aboutus',
+        element: <AboutUs />,
       },
     ],
   },

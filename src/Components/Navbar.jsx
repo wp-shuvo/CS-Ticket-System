@@ -45,20 +45,30 @@ const Navbar = () => {
           to="/"
           className=" font-extrabold text-xl text-transparent bg-clip-text bg-gradient-to-tr from-[#632ee3] to-[#9f62f2] flex items-center gap-1.5"
         >
-          <img className="w-[30px]" src={logo} alt="" />
+          <img
+            className="w-[30px] hidden md:block lg:block"
+            src={logo}
+            alt=""
+          />
           NexaStore
         </Link>
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1 font-bold text-[16px]">
           <li>
-            <NavLink to="/">Home</NavLink>
+            <NavLink to="/" className="link link-hover">
+              Home
+            </NavLink>
           </li>
           <li>
-            <NavLink to="/apps">Apps</NavLink>
+            <NavLink to="/apps" className="link link-hover">
+              APPs
+            </NavLink>
           </li>
           <li>
-            <NavLink to="/installation">Installation</NavLink>
+            <NavLink to="/installation" className="link link-hover">
+              Installation
+            </NavLink>
           </li>
         </ul>
       </div>

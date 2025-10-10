@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import useApps from '../Hooks/useApps';
 import AppCard from '../Components/AppCard';
+import errorImage from '../assets/App-Error.png';
+import { Link } from 'react-router';
 
 const Apps = () => {
   const { apps } = useApps();
@@ -59,11 +61,27 @@ const Apps = () => {
 
       {/* apps */}
       <div className="w-full flex flex-col items-center">
-        <div className="grid grid-cols-2  items-center justify-center  md:grid-cols-3 lg:grid-cols-4 lg:px-[80px]">
-          {searchedApps.map(app => (
-            <AppCard key={app.id} app={app} />
-          ))}
-        </div>
+        {searchedApps.length > 0 ? (
+          <div className="grid grid-cols-2  items-center justify-center  md:grid-cols-3 lg:grid-cols-4 lg:px-[80px]">
+            {searchedApps.map(app => (
+              <AppCard key={app.id} app={app} />
+            ))}
+          </div>
+        ) : (
+          <div className=" font-bold flex flex-col justify-center text-center items-center ">
+            <img src={errorImage} alt="" />
+            <h1 className="text-5xl text-red-600">Oops, App not found!</h1>
+            <p className="mt-5 text-2xl ">
+              The page you are looking for is not available.
+            </p>
+            <Link
+              to="/"
+              className="btn bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)100%)] text-white font-semibold px-10 py-5 mt-5"
+            >
+              Go Back!
+            </Link>
+          </div>
+        )}
       </div>
     </div>
   );
